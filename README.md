@@ -7,7 +7,7 @@
 ![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-Analisis eksplorasi data terhadap **584 Netflix Original Films** dari tahun 2015–2021, mencakup tren genre, distribusi kualitas berdasarkan skor IMDB, pola rilis konten, dan perbandingan konten berbahasa Inggris vs non-Inggris.
+Analisis eksplorasi data terhadap **584 Netflix Original Films** dari tahun 2014–2021, mencakup tren genre, distribusi kualitas berdasarkan skor IMDB, pola rilis konten, dan perbandingan konten berbahasa Inggris vs non-Inggris.
 
 ---
 
